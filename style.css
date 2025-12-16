@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header h1{
+  font-family: "Bitcount Prop Double Ink", system-ui;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color:#ffff;
+  font-size: 2.5rem;
+  background-color: rgba(255,255,255,0.2);
+
+}
+
+header {
+    background:linear-gradient(rgb(102, 135, 167), rgb(133, 113, 133));
+    width: 100%;
+    padding: 20px;
+    justify-items: center;
+}
+
+nav{
+    width: 100%;
+    background-color: rgb(192, 185, 199);
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li{
+    padding: 20px;
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #ffff;
+}
+
+nav li:hover{
+    background: #746e6e;
+    color: #ffff;
+}
+
+nav a:hover{
+    color: rgb(236, 199, 224);
+}
+
+main{
+    text-align: center;
+    border-width: 0cap;
+    padding: 0;
+    
+}
+
+main section{
+    background-color: bisque;
+    color: rgb(114, 115, 116);
+    max-width: 100%;
+    margin: auto;
+    padding: 20px;
+    box-shadow: 0 4, 55;
+    margin-bottom: 30px;
+    border-radius: 50px;
+    
+}
+
+main section:hover{
+    background-position: 10px;
+    transform: scale(1.02);
+    transition: cubic-bezier(0.39, 0.575, 0.565, 1);
+}
+
+main section h2{
+    color: blue;
+
+}
+
+main section h3{
+    color: blue;
+    text-align: center;
+    align-items: center;
+}
+
+section img{
+    display: center;
+    border-radius: 20px;
+}
+
+.imagen{
+    background: url(https://th.bing.com/th/id/R.327e011c4b05c1228e458409274d023a?rik=A788jh2RzdNuJA&riu=http%3a%2f%2fblog.educalix.com%2fwp-content%2fuploads%2f2023%2f06%2f5206962_8bf4.jpg&ehk=cQ%2fPN8Rca5rPvaZd3qPWGTXOqAnON%2bO6q9d%2fKggr0l0%3d&risl=&pid=ImgRaw&r=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    display: flex;
+    text-shadow: #746e6e;
+    -webkit-text-stroke: #746e6e;
+    font-family: 'Courier New', Courier, monospace;
+    color:aqua;
+    
+}
+
+
+.imagen h1{
+    color:#f1f0f0;
+    
+}
+
+.imagen h2{
+    color: antiquewhite;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+.banner h1 {
+    position: relative;    
+    color: white;           
+    font-size: 3rem;        
+    text-shadow: 4px 4px 8px black;     
+    -webkit-text-stroke: 1px #222;      
+}
+
+.formulario {
+    width: 400px;               
+    margin: 20px auto;          
+    padding: 20px;              
+    border: 2px solid #444;     
+    border-radius: 10px;        
+    background-color: #f7f7f7;  
+}
+
+.formulario label {
+    display: block;             
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;              
+    margin-bottom: 15px;        
+    border: 1px solid #666;     
+    border-radius: 5px;         
+    font-size: 1rem;            
+    font-family: inherit;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2a7df0;  
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.formulario button:hover {
+    background-color: #1c5ec4;
+}
+
+.tabla-datos {
+    width: 100%;
+    border-collapse: collapse;    
+    margin-top: 20px;
+}
+
+.tabla-datos th,
+.tabla-datos td {
+    border: 1px solid #444;       
+    padding: 10px;                
+    text-align: center;           
+}
+
+.tabla-datos th {
+    background-color: #e3e3e3;    
+    font-weight: bold;
+}
+
+.pie {
+    background-color: #222;   
+    color: #f0f0f0;           
+    text-align: center;       
+    padding: 20px 0;          
+    margin-top: 40px;         
+}
